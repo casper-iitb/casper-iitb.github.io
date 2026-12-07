@@ -92,6 +92,15 @@
   email: 25m2137@iitb.ac.in
   github: Shivam-official16
 
+- name: Masters@CASPER (Om)
+  image: assets/img/om.jpg
+  degree: MS by Research at IIT Bombay
+  year: 2026 -
+  topic: "Multi-Chip Module GPU (MCM-GPU)"
+  profile: https://github.com/Grok-le
+  email: 26m2108@iitb.ac.in
+  github: Grok-le
+
 - name: Masters@CASPER (Aditya)
   image: assets/img/aditya.jpg
   degree: M.Tech at IIT Bombay
